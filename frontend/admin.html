@@ -1,0 +1,31 @@
+<!-- planification/frontend/admin.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="admin.css">
+    <title>Administration</title>
+</head>
+<body>
+    <h2>Gestion des membres 👥</h2>
+    <button onclick="logout()" class="logout-button">Se déconnecter</button>
+
+    <div id="message"></div>
+    <table>
+        <thead>
+            <tr>
+                <th>Nom</th>
+                <th>Email</th>
+                <th>Rôle</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="userTable"></tbody>
+    </table>
+
+    <script src="admin.js"></script>
+</body>
+</html>

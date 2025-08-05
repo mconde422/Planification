@@ -1,0 +1,41 @@
+/* planification/frontend/dashboard.css */
+
+body {
+  flex-direction: column;
+  align-items: center;
+}
+
+h2#bienvenue {
+  margin-bottom: 20px;
+}
+
+div.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+div#taches {
+  margin-top: 20px;
+  width: 100%;
+  max-width: 800px;
+}
+
+div#taches div {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  margin-bottom: 15px;
+}
+
+div#taches div h4 {
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+
+div#taches div p {
+  margin: 0;
+  color: #666;
+}
